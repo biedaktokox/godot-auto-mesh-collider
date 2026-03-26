@@ -1,0 +1,33 @@
+# Godot Automatic Mesh Collider
+
+Automatic, real-time mesh collider generation for Godot, based on Unity's mesh collider.
+
+## Features
+- Automatic collision shape updates when the mesh changes
+- Multiple collision shape options
+- Unity-like workflow inside Godot
+
+## Installation
+1. Download *'mesh_collision_3d.gd'* file
+2. Put it anywhere in your Godot project folder
+
+## Usage
+1. Create new node and search for *'MeshCollision3D'*
+2. Assign your mesh
+3. Configure properties
+
+## Properties
+
+- **auto_sync** *(bool, default: true)*  
+	If *true*, the collision updates automatically when **mesh**, **shape**, or **axis** changes.
+
+- **mesh** *(Mesh)*  
+  The mesh used to generate the collider.
+
+- **shape** *(Shape_Type, default: TRIMESH)*  
+  Defines collision shape *(TRIMESH, CONVEX, SIMPLIFIED_CONVEX, BOUNDING_BOX, CAPSULE, CYLINDER, SPHERE)*.
+
+- **axis** *(Axis, default: LONGEST)*  
+  Used for Capsule, Cylinder, and Sphere shapes.  
+  Determines parameters of the generated collider.  
+  *LONGEST* automatically selects the axis based on the largest dimension of the mesh.
