@@ -19,15 +19,25 @@ Automatic, real-time mesh collider generation for Godot, based on Unity's mesh c
 ## Properties
 
 - **auto_sync** *(bool, default: true)*  
-	If *true*, the collision updates automatically when **mesh**, **shape**, or **axis** changes.
+If *true*, the collision updates automatically when **mesh**, **shape**, or **axis** changes.
 
 - **mesh** *(Mesh)*  
-  The mesh used to generate the collider.
+The mesh used to generate the collider.
 
 - **shape** *(Shape_Type, default: TRIMESH)*  
-  Defines collision shape *(TRIMESH, CONVEX, SIMPLIFIED_CONVEX, BOUNDING_BOX, CAPSULE, CYLINDER, SPHERE)*.
+Defines collision shape *(TRIMESH, CONVEX, SIMPLIFIED_CONVEX, BOUNDING_BOX, CAPSULE, CYLINDER, SPHERE)*.
 
 - **axis** *(Axis, default: LONGEST)*  
-  Used for Capsule, Cylinder, and Sphere shapes.  
-  Determines parameters of the generated collider.  
-  *LONGEST* automatically selects the axis based on the largest dimension of the mesh.
+Used for Capsule, Cylinder, and Sphere shapes.  
+Determines parameters of the generated collider.  
+*LONGEST* automatically selects the axis based on the largest dimension of the mesh.
+
+- **position_offset** *(Vector3, default: Vector3.ZERO)*  
+Actual Node3D position.  
+Use this instead of the Node3D position,  
+because generating certain shapes can change the Node3D's position.
+
+- **rotation_offset** *(Vector3, default: Vector3.ZERO)*  
+Actual Node3D rotation.  
+Use this instead of the Node3D rotation,  
+because generating certain shapes can change the Node3D's rotation.
