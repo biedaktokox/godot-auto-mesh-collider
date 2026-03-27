@@ -1,6 +1,9 @@
-# Godot Automatic Mesh Collider
+# Godot Automatic Mesh Collision
 
-Automatic, real-time mesh collider generation for Godot, based on Unity's mesh collider.
+Automatic, real-time mesh collision generation for Godot, based on Unity's mesh collider.
+
+## Showcase
+https://github.com/user-attachments/assets/6b78e579-7c37-41d6-9d85-413215f41053
 
 ## Features
 - Automatic collision shape updates when the mesh changes
