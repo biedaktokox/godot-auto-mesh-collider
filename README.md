@@ -30,7 +30,7 @@ The mesh used to generate the collider.
 - **shape** *(Shape_Type, default: TRIMESH)*  
 Defines collision shape *(TRIMESH, CONVEX, SIMPLIFIED_CONVEX, BOUNDING_BOX, CAPSULE, CYLINDER, SPHERE)*.
 
-- **margin** *(float, default: 0.0)*
+- **margin** *(float, default: 0.0)*  
 Adds a buffer around the collision shape. Setting this value too much bellow 0.0 may cause weird outcomes. For trimesh it may inverse collision faces.
 
 - **axis** *(Axis, default: LONGEST)*  
@@ -38,7 +38,7 @@ Used for Capsule, Cylinder, and Sphere shapes.
 Determines parameters of the generated collider.  
 *LONGEST* automatically selects the axis based on the largest dimension of the mesh.
 
-- **radius_axis** *(Radius_Axis, default: LONGER)*
+- **radius_axis** *(Radius_Axis, default: LONGER)*  
 Used for Capsule, Cylinder, and Sphere shapes.
 Determines how the radius is calculated from the two remaining axes after the main axis is chosen.
 
